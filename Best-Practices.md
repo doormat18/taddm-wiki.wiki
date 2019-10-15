@@ -1,0 +1,1 @@
+The following best practices are available for TADDM:
