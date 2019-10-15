@@ -1,0 +1,1 @@
+This section of the wiki includes overview and planning information for Tivoli Application Dependency Discovery Manager.
