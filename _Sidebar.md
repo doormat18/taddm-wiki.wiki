@@ -3,3 +3,4 @@
   * [Level 1 Versus Level 2 Discovery](https://github.com/doormat18/taddm-wiki/wiki/Level-1-Versus-Level-2-Discovery)
 * [Best Practices](https://github.com/doormat18/taddm-wiki/wiki/Best-Practices)
   * [Setting up a Cygwin OpenSSH Server for Windows Domains on a TADDM Gateway Server](https://github.com/doormat18/taddm-wiki/wiki/Setting-up-a-Cygwin-OpenSSH-Server-for-Windows-Domains-on-a-TADDM-Gateway-Server)
+  * [Setting AdminInfo on a ComputerSystem](https://github.com/doormat18/taddm-wiki/wiki/Setting-AdminInfo-on-a-ComputerSystem)
