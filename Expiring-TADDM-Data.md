@@ -40,7 +40,7 @@ The script [taddm\_archive.jy](https://github.com/doormat18/taddm-tools/blob/mas
 2.  **Attempt a Rediscovery –** Use the '-s' option of taddm\_archive.jy to export the systems older than your period (90 days in this example) to attempt a rediscovery:
 
         bash# cd $COLLATION_HOME/custom
-        bash# ./taddm_archive.jy -A 90 -C ComputerSystem -s OlderThan90 | tee ../bin/OlderThan90.txt
+        bash# ./taddm_archive.jy -A 90 -C ComputerSystem -s OlderThan90
         bash# ../bin/loadscope.jy -s “OldMachinesScope” load ./OlderThan90.txt
 
 Now you should be able to go to your discovery server and run a discovery against this scope.
@@ -61,7 +61,7 @@ Now you should be able to go to your discovery server and run a discovery agains
 Objects in the TADDM database maintain a 'LastModifiedTime' which indicates the last time the object was discovered or any components of the object were changed. This attribute can be used to determine what objects have not been modified in a certain amount of time.
 
   
-**api.sh**
+### api.sh
 
   
 LastModifiedTime is in Milliseconds from January 1, 1970 (epoch). For comparison purposes, you can use  
@@ -80,7 +80,7 @@ An example using the api.sh script to find all ComputerSystems that have not bee
 
 **You could also use AppServer or some other ClassName in the above Query rather than ComputerSystem**
 
-**taddm\_archive.jy**
+### taddm\_archive.jy
 
 To find out the objects in a class that are older than a specific age in days, you would do:
 
@@ -90,21 +90,18 @@ To find out the objects in a class that are older than a specific age in days, y
 This will return a list of GUIDs, DisplayNames that have not been modified in 30 days.
 
 **Archiving Old Systems**
-
+-----------------------
 It may be useful to save the systems that are old in XML format prior to deleting them. To do that, you would do the following:
 
-**api.sh**
+### api.sh
 
 Using the lastModifiedTime from above with the api.sh script to find all ComputerSystems that have not been modified in 30 days would be:
-
-  
- 
 
     bash# $COLLATION_HOME/bin/sdk/api.sh -u user -p password find --depth 3 "select * from ComputerSystem where lastModifiedTime<'1271185585000'" >> export.xml
 
 **You could also use AppServer or some other ClassName in the above Query rather than ComputerSystem**
 
-**taddm\_archive.jy**
+### taddm\_archive.jy
 
 Using the taddm\_archive.jy script, you have two archive options:
 
@@ -119,8 +116,8 @@ For example:
 This will save all ComputerSystems not modified in 30 days as <GUID>.XML in ./export
 
 **Creating a Scope with Old Systems for Rediscovery**
-
-**taddm\_archive.jy**
+-----------------------
+### taddm\_archive.jy
 
 Using the taddm\_archive.jy script, you can:
 
@@ -138,10 +135,10 @@ This will save all ComputerSystems not modified in 30 days into a file Olderthan
 Note that if disableDNSLookups is set to true (default is false) in collation.properties on the TADDM server where you are executing the script, then the -s scope generation will not work. 
 
 **Deleting Old Systems**
-
+-----------------------
 In order to delete the systems that are old you would do the following:
 
-**api.sh**
+### api.sh
 
 Using the xml file that was saved in the export, you would need to parse all of the GUIDs out and then delete them one by one using the following command:
 
@@ -149,18 +146,18 @@ Using the xml file that was saved in the export, you would need to parse all of 
 
 **It is beyond the scope of this document to describe how to parse the xml and retrieve the GUIDs**
 
-**taddm\_archive.jy**
+### taddm\_archive.jy
 
 The taddm\_archive.jy script can delete the old objects using the following syntax:
 
     bash# cd $COLLATION_HOME/custom bash# ./taddm_archive.jy -A 30 -C ComputerSystem -D -S -E export
 
-It is not necessary to Save (-S -E export) the data prior to deleting it, However it is recommended if you are NOT doing regular database backups.
+> It is not necessary to Save (-S -E export) the data prior to deleting it, However it is recommended if you are NOT doing > regular database backups.
 
 This will save all ComputerSystems not modified in 30 days as <GUID>.XML in ./export and then also delete them from the system.
 
 **taddm\_archive.jy Installation and Usage**
-
+-----------------------
 [Download](https://github.com/doormat18/taddm-wiki/blob/master/archive_v2.4.zip) and extract the zip file to $COLLATION\_HOME/custom. You may need to create the directory 'custom'. $COLLATION\_HOME is by default /opt/IBM/taddm/dist.
 
 For non-Windows platforms, make the scripts executable by issuing the following command.
@@ -225,7 +222,7 @@ For Windows, you need to execute the taddm\_archive.bat wrapper script for jytho
                        Defaults to single thread
 
 **Automating Data Expiration**
-
+-----------------------
 It is an important best practice to run data expiration on a regular basis. The following section describes some tips and provides some tools to get you started in automating data expiration.
 
 In the zip file you will find three tools to assist you in automating data expiration.
