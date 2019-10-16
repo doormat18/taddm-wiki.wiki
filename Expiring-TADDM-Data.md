@@ -152,29 +152,31 @@ The taddm\_archive.jy script can delete the old objects using the following synt
 
     bash# cd $COLLATION_HOME/custom bash# ./taddm_archive.jy -A 30 -C ComputerSystem -D -S -E export
 
-> It is not necessary to Save (-S -E export) the data prior to deleting it, However it is recommended if you are NOT doing > regular database backups.
+> It is not necessary to Save (-S -E export) the data prior to deleting it, However it is recommended if you are NOT doing  regular database backups.
 
 This will save all ComputerSystems not modified in 30 days as <GUID>.XML in ./export and then also delete them from the system.
 
 **taddm\_archive.jy Installation and Usage**
 -----------------------
-[Download](https://github.com/doormat18/taddm-wiki/blob/master/archive_v2.4.zip) and extract the zip file to $COLLATION\_HOME/custom. You may need to create the directory 'custom'. $COLLATION\_HOME is by default /opt/IBM/taddm/dist.
+Download the following files to $COLLATION\_HOME/custom. You may need to create the directory 'custom'. $COLLATION\_HOME is by default /opt/IBM/taddm/dist. 
+* [taddm\_archive.jy](https://github.com/doormat18/taddm-tools/blob/master/custom/taddm_archive.jy) 
+* Windows only: [taddm\_archive.bat](https://github.com/doormat18/taddm-tools/blob/master/custom/taddm_archive.bat) 
 
 For non-Windows platforms, make the scripts executable by issuing the following command.
 
-    chmod a+rx archive.sh taddm_archive.jy
+    chmod a+rx taddm_archive.jy
 
 Note that if disableDNSLookups is set to true (default is false) in collation.properties on the TADDM server where you are executing the script, then the -s scope generation will not work.
 
 For Windows, you need to execute the taddm\_archive.bat wrapper script for jython to work properly.
 
-    bash$ ./taddm\_archive.jy --help
-    usage: script\_name \[options\]  
-     or: script\_name \[options\] -H displayName|-A days \[ -S -D -C -E dir\]
+    bash$ ./taddmarchive.jy --help
+    usage: script_name [options]  
+     or: script_name [options] -H displayName|-A days [ -S -D -C -E dir]
 
   
-   Return Model Objects that have not been modifed in AGE Days.  Optionally  
-   Save and Delete these objects
+    Return Model Objects that have not been modifed in AGE Days.  Optionally  
+    Save and Delete these objects
 
     Options:
 
@@ -193,7 +195,7 @@ For Windows, you need to execute the taddm\_archive.bat wrapper script for jytho
                        ClassName (defaults to ComputerSystem)  
                        An age of '0' will return all objects in the class.  
     -S                 Save Objects that are 'Old' in XML format  
-    -s scope\_name      Create a scope named 'scope\_name' of old machines  
+    -s scope_name      Create a scope named 'scope_name' of old machines  
     -H                 displayName -- Ignore age and use this specific displayname  
     -C                 Classname to examine -- Defaults to ComputerSystem -- a good  
                        alternative would be AppServer  
@@ -205,17 +207,17 @@ For Windows, you need to execute the taddm\_archive.bat wrapper script for jytho
                        WindowsComputerSystem instances  
     --l2orphans        Use all L2Interface instances that are orphans irrespective of  
                        age. -C option must be 'L2Interface'. -A option must be 0.  
-    --chk\_sups         Check the superiors table to ensure that the instances are  
+    --chk_sups         Check the superiors table to ensure that the instances are  
                        not part of a naming rule  
-    --skip\_zos         Skip all zOS components, recommended if running z/OS DLA in
+    --skip_zos         Skip all zOS components, recommended if running z/OS DLA in
 
                        delta mode  
                        not part of a naming rule  
     -q                 Display the SQL query used
 
-    --print\_laststored Display LastStored in addition to GUID and DisplayName  
+    --print_laststored Display LastStored in addition to GUID and DisplayName  
     --epoch=<time>     Use specific epoch formated time instead of -A age option  
-    --skip\_failed=<weeks>        
+    --skip_failed=<weeks>        
                        Skip deletion of components if there is a failed session sensor  
                        matching the contexIp in the last <weeks> week(s).  
     -t num             Number of threads to use for deletion, ignored if -D is not used,  
@@ -225,16 +227,17 @@ For Windows, you need to execute the taddm\_archive.bat wrapper script for jytho
 -----------------------
 It is an important best practice to run data expiration on a regular basis. The following section describes some tips and provides some tools to get you started in automating data expiration.
 
-In the zip file you will find three tools to assist you in automating data expiration.
+Below you will find tools to assist you in automating data expiration.
 
-*   **classes.txt **\- This file lists all of the CI classes to expire. The classes listed by default are best practice. You may need to add or remove classes to fit the requirements for your environment. Use # to add comments or comment out classes for specific runs.
-*   **archive.ps1/archive.sh** \- This script executes taddm\_archive.jy for all of the CI classes in classes.txt according to best practices. It automatically creates sub-directories under %COLLATION\_HOME%\\custom for the classes and timestamp of the execution.  
+*   **[classes.txt](https://github.com/doormat18/taddm-tools/blob/master/custom/classes.txt)** \- This file lists all of the CI classes to expire. The classes listed by default are best practice. You may need to add or remove classes to fit the requirements for your environment. Use # to add comments or comment out classes for specific runs.
+*   **[archive.ps1](https://github.com/doormat18/taddm-tools/blob/master/custom/archive.ps1)/[archive.sh](https://github.com/doormat18/taddm-tools/blob/master/custom/archive.sh)** \- This script executes taddm\_archive.jy for all of the CI classes in classes.txt according to best practices. It automatically creates sub-directories under %COLLATION\_HOME%\\custom for the classes and timestamp of the execution.  
     The default AGE variable is 182 and the default LIMIT variable is 1000000.  
     At the end of execution, e-mail notification is present (Notification.ps1 is called for Windows and mailx for Unix) to send an e-mail notification that the job finished. The script may need tweaked to get e-mail notification to work.  
     This script should not be considered final and will most likely require some tweaking for your requirements and environment. This is a good starting point for automating data expiration.  
     archive.sh has only been tested on Linux and may not work on AIX.
-*   **archive.properties** - Edit this file to set properties for archive.sh/ps1. Make sure that you set archive.skipzos=true if you are running zDLA in delta mode.
-*   **Notification.ps1** - WINDOWS ONLY. This is a powershell script to send e-mail notifications via SMTP. Edit the script to set the default $from variable and $smtpServer variable for your environment.
+    Ensure that archive.sh is executable after downloading (chmod a+rx archive.sh)
+*   **[archive.properties](https://github.com/doormat18/taddm-tools/blob/master/custom/archive.properties)** - Edit this file to set properties for archive.sh/ps1. Make sure that you set archive.skipzos=true if you are running zDLA in delta mode.
+*   **[Notification.ps1](https://github.com/doormat18/taddm-tools/blob/master/custom/Notification.ps1)** - WINDOWS ONLY. This is a powershell script to send e-mail notifications via SMTP. Edit the script to set the default $from variable and $smtpServer variable for your environment.
 
 For notification to work on Windows, you may need to install PowerShell if you are running on Windows 2003. Also, make sure that you run 'Set-ExecutionPolicy Unrestricted' for both the 32-bit and 64-bit powershell at the command prompt. This only needs done once.
 
