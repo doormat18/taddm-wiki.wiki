@@ -4,3 +4,4 @@ The following best practices are available for TADDM:
   * [Setting AdminInfo on a ComputerSystem](https://github.com/doormat18/taddm-wiki/wiki/Setting-AdminInfo-on-a-ComputerSystem)
   * [Expiring TADDM Data](https://github.com/doormat18/taddm-wiki/wiki/Expiring-TADDM-Data)
   * [IP Dependencies](https://github.com/doormat18/taddm-wiki/blob/master/IP%20Dependencies.pdf)
+  * [Unveiling location tagging](https://github.com/doormat18/taddm-wiki/wiki/Unveiling-TADDM-location-tagging)
