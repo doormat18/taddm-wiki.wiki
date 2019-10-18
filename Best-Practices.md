@@ -5,3 +5,4 @@ The following best practices are available for TADDM:
   * [Expiring TADDM Data](https://github.com/doormat18/taddm-wiki/wiki/Expiring-TADDM-Data)
   * [IP Dependencies](https://github.com/doormat18/taddm-wiki/blob/master/IP%20Dependencies.pdf)
   * [Unveiling location tagging](https://github.com/doormat18/taddm-wiki/wiki/Unveiling-TADDM-location-tagging)
+  * [Purge Change History](https://github.com/doormat18/taddm-wiki/wiki/Purge-Change-History)
