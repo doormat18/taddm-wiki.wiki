@@ -37,9 +37,9 @@ If you don't have this package installed, you will likely see the following erro
     
 6.  Select “Monitoring Agent for TADDM Serviceability and Manageability  V07.22.00.00”
     
-7.  Run the post-installation configuration command
+7.  Run the post-installation configuration command  
      
-    /opt/IBM/ITM/bin/itmcmd config -A za  
+    `/opt/IBM/ITM/bin/itmcmd config -A za` 
     
 8.  After answering 1 (Yes) to “Edit Monitoring Agent for TADDM Serviceability and Manageability settings?” and “Edit TADDM User Account settings?”, use the default user name and password (leave it blank) for accessing the TADDM server with the default administrator account and password. Obviously use different values for your TADDM server if needed.
     
