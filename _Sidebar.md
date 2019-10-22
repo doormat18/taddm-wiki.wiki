@@ -7,3 +7,4 @@
   * [Expiring Data](https://github.com/doormat18/taddm-wiki/wiki/Expiring-TADDM-Data)
   * [Unveiling location tagging](https://github.com/doormat18/taddm-wiki/wiki/Unveiling-TADDM-location-tagging)
   * [Purge Change History](https://github.com/doormat18/taddm-wiki/wiki/Purge-Change-History)
+  * [Self Monitoring](https://github.com/doormat18/taddm-wiki/wiki/TADDM-Self-Monitoring)
