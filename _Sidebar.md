@@ -11,3 +11,4 @@
   * [Asynchronous Discovery](https://github.com/doormat18/taddm-wiki/wiki/Asynchronous-Discovery-(ASD))
   * [BizApp Mapping](https://github.com/doormat18/taddm-wiki/wiki/Business-Application-Mapping)
     * [Grouping Composer](https://github.com/doormat18/taddm-wiki/wiki/Grouping-Composer-(7.2.1))
+    * [Discovery & Mapping](https://github.com/doormat18/taddm-wiki/wiki/Business-Application-discovery-and-mapping-with-TADDM-7.2.1)
