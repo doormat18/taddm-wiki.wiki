@@ -9,3 +9,4 @@
   * [Purge Change History](https://github.com/doormat18/taddm-wiki/wiki/Purge-Change-History)
   * [Self Monitoring](https://github.com/doormat18/taddm-wiki/wiki/TADDM-Self-Monitoring)
   * [Asynchronous Discovery](https://github.com/doormat18/taddm-wiki/wiki/Asynchronous-Discovery-(ASD))
+  * [Business Application Mapping](https://github.com/doormat18/taddm-wiki/wiki/Business-Application-Mapping)
