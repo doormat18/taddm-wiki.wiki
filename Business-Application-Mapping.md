@@ -1,0 +1,1 @@
+The following best practices are available for Business Application Mapping in Tivoli Application Dependency Discovery Manager:
