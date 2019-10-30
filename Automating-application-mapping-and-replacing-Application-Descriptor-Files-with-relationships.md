@@ -12,4 +12,9 @@ In TADDDM 7.2.1 the Grouping Composer function provides an alternate way to asso
 
 Be advised, that to benefit from reading this paper, you should be familiar with the Common Data Model, and in particular how it support object inheritance and relationships.
 
-To download the paper, click **[here](https://github.com/doormat18/taddm-wiki/blob/master/TADDM_An_Alternative_to_Using_ApplicationDescriptorFiles_V1.0.pdf)**. Please not that the paper as well as the scripts discussed in the paper can be downloaded from the **Attachments** tab.
+* [TADDM_An_Alternative_to_Using_ApplicationDescriptorFiles_V1.0.pdf](https://github.com/doormat18/taddm-wiki/raw/master/TADDM_An_Alternative_to_Using_ApplicationDescriptorFiles_V1.0.pdf)
+* [groupManager.bat](https://github.com/doormat18/taddm-wiki/raw/master/groupManager.bat)
+* [groupManager.py](https://github.com/doormat18/taddm-wiki/raw/master/groupManager.py)
+* [relationshipManager.bat](https://github.com/doormat18/taddm-wiki/raw/master/relationshipManager.bat)
+* [relationshipManager.py](https://github.com/doormat18/taddm-wiki/raw/master/relationshipManager.py)
+* [taddmJythonApiHelper.py](https://github.com/doormat18/taddm-wiki/raw/master/taddmJythonApiHelper.py)
