@@ -12,3 +12,4 @@
   * [BizApp Mapping](https://github.com/doormat18/taddm-wiki/wiki/Business-Application-Mapping)
     * [Grouping Composer](https://github.com/doormat18/taddm-wiki/wiki/Grouping-Composer-(7.2.1))
     * [Discovery & Mapping](https://github.com/doormat18/taddm-wiki/wiki/Business-Application-discovery-and-mapping-with-TADDM-7.2.1)
+    * [Replacing ADFs](https://github.com/doormat18/taddm-wiki/wiki/Automating-application-mapping-and-replacing-Application-Descriptor-Files-with-relationships)
