@@ -1,0 +1,3 @@
+When mapping business application in TADDM, it is required to engage application teams for information regarding their application. This questionnaire will allow you to ask for the proper information needed for mapping and give you MQL rule templates for use with the grouping composer.
+
+[Application Mapping Questionnaire.xlsx](https://github.com/doormat18/taddm-wiki/raw/master/Application%20Mapping%20Questionnaire.xlsx)
