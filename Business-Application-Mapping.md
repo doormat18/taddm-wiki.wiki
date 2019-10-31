@@ -4,3 +4,4 @@ The following best practices are available for Business Application Mapping in T
 * [Discovery and Mapping with TADDM (7.2.1)](https://github.com/doormat18/taddm-wiki/wiki/Business-Application-discovery-and-mapping-with-TADDM-7.2.1)
 * [Automating application mapping and replacing Application Descriptor Files with relationships](https://github.com/doormat18/taddm-wiki/wiki/Automating-application-mapping-and-replacing-Application-Descriptor-Files-with-relationships)
 * [Business Application Questionnaire](https://github.com/doormat18/taddm-wiki/wiki/Business-Application-Questionnaire)
+* [Migrating Business Application Definitions](https://github.com/doormat18/taddm-wiki/wiki/Migrating-Business-Application-Definitions)
