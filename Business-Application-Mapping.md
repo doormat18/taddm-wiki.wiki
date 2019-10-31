@@ -6,3 +6,4 @@ The following best practices are available for Business Application Mapping in T
 * [Business Application Questionnaire](https://github.com/doormat18/taddm-wiki/wiki/Business-Application-Questionnaire)
 * [Migrating Business Application Definitions](https://github.com/doormat18/taddm-wiki/wiki/Migrating-Business-Application-Definitions)
 * [Grouping Patterns](https://github.com/doormat18/taddm-wiki/wiki/Grouping-Patterns)
+* [Creating Empty Business Applications](https://github.com/doormat18/taddm-wiki/wiki/Creating-Empty-Business-Applications)
