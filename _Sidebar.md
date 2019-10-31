@@ -16,3 +16,4 @@
     * [BizApp Questionnaire](https://github.com/doormat18/taddm-wiki/wiki/Business-Application-Questionnaire)
     * [Migrating Definitions](https://github.com/doormat18/taddm-wiki/wiki/Migrating-Business-Application-Definitions)
     * [Grouping Patterns](https://github.com/doormat18/taddm-wiki/wiki/Grouping-Patterns)
+    * [Creating Empty BizApps](https://github.com/doormat18/taddm-wiki/wiki/Creating-Empty-Business-Applications)
