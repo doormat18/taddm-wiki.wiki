@@ -15,3 +15,4 @@
     * [Replacing ADFs](https://github.com/doormat18/taddm-wiki/wiki/Automating-application-mapping-and-replacing-Application-Descriptor-Files-with-relationships)
     * [BizApp Questionnaire](https://github.com/doormat18/taddm-wiki/wiki/Business-Application-Questionnaire)
     * [Migrating Definitions](https://github.com/doormat18/taddm-wiki/wiki/Migrating-Business-Application-Definitions)
+    * [Grouping Patterns](https://github.com/doormat18/taddm-wiki/wiki/Grouping-Patterns)
