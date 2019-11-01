@@ -19,3 +19,4 @@
     * [Creating Empty BizApps](https://github.com/doormat18/taddm-wiki/wiki/Creating-Empty-Business-Applications)
   * [Scope Management](https://github.com/doormat18/taddm-wiki/wiki/Scope-Management)
     * [Automating Loading](https://github.com/doormat18/taddm-wiki/wiki/Automating-Scope-Loading)
+    * [Building from Discovered](https://github.com/doormat18/taddm-wiki/wiki/Building-Scope-Sets-from-Discovered-Systems)
