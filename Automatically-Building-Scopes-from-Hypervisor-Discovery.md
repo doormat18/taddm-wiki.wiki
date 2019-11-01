@@ -10,14 +10,14 @@ Here are the error conditions along with the corresponding log file and grep que
 
 | Error | Log | Grep |
 | --- | --- | --- |
-| Ping failed | PingSensor-\* | Ping failed for IP address .\* on all ports |
-| Port sensor found nothing | PortSensor-\* | INFO sensor\\.PortScanSensor .\* found nothing |
-| SSH session error | SessionSensor-\* | CTJTP1160E The application cannot establish the following SSH session |
-| .NET version failure | SessionSensor-\* | CTJTP1135E The following text is the exit status: -2146232576 |
-| WMI error | SessionSensor-\* | CTJTP1163E The following WMI session and SSH sessions cannot be established |
-| svmon failure | AixComputerSystemSensor-\* | CTJTD0809W Sensor cannot discover virtual memory configuration |
-| lsof failure | GenericServerSensor-\* | CTJTD0312E No Listening Processes Found |
-| lspartition failure | HmcSensor-\* | WARN processors.LspartitionProcessor - CTJTD0829E Error executing command:lspartition -dlpar |
+| Ping failed | PingSensor-\* | `Ping failed for IP address .* on all ports` |
+| Port sensor found nothing | PortSensor-\* | `INFO sensor\.PortScanSensor .* found nothing` |
+| SSH session error | SessionSensor-\* | `CTJTP1160E The application cannot establish the following SSH session` |
+| .NET version failure | SessionSensor-\* | `CTJTP1135E The following text is the exit status: -2146232576` |
+| WMI error | SessionSensor-\* | `CTJTP1163E The following WMI session and SSH sessions cannot be established` |
+| svmon failure | AixComputerSystemSensor-\* | `CTJTD0809W Sensor cannot discover virtual memory configuration` |
+| lsof failure | GenericServerSensor-\* | `CTJTD0312E No Listening Processes Found` |
+| lspartition failure | HmcSensor-\* | `WARN processors.LspartitionProcessor - CTJTD0829E Error executing command:lspartition -dlpar` |
 
 Here is sample output from the checklogs.sh script.
 
@@ -41,13 +41,13 @@ Create the directory $COLLATION\_HOME/custom/**scopes**. This is where the scope
 
 ### Configuring Hypervisor Scopes
 
-The input to the entire process is the hypervisor scopes, which must be maintained manually. Currently, System P and vCenter are supported. Within a hypervisor type, you can add scopes for various geographies and the child system scopes will be created according to geo. For this, a naming convention is used for the scope files. The file names (and scope names) end with "\_<geo>" where <geo> is the particular geography name. For example, a scope listing the vCenters for North America could be named scopes/**vcenter\_NA**.scope.
+The input to the entire process is the hypervisor scopes, which must be maintained manually. Currently, System P and vCenter are supported. Within a hypervisor type, you can add scopes for various geographies and the child system scopes will be created according to geo. For this, a naming convention is used for the scope files. The file names (and scope names) end with "\_\<geo\>" where \<geo\> is the particular geography name. For example, a scope listing the vCenters for North America could be named scopes/**vcenter\_NA**.scope.
 
-For vCenter scopes, the file name must conform to the naming convention **vcenter\_<geo>.scope** for the script to process it. The target IP addresses for the VMware vCenter should be put in these files.
+For vCenter scopes, the file name must conform to the naming convention **vcenter\_\<geo\>.scope** for the script to process it. The target IP addresses for the VMware vCenter should be put in these files.
 
-For System P HMC scopes, the file name must conform to the naming convention **systemp\_hmc\_<geo>.scope** for the script to process it. The target IP addresses for the HMC should be put in these files.
+For System P HMC scopes, the file name must conform to the naming convention **systemp\_hmc\_\<geo\>.scope** for the script to process it. The target IP addresses for the HMC should be put in these files.
 
-Create the scope files for the proper hypervisors under the scopes directory. For details about the format of a scope file, see the [TADDM user's guide](http://www-01.ibm.com/support/knowledgecenter/SSPLFC_7.2.2/com.ibm.taddm.doc_7.2.2/UserGuide/t_cmdb_loaddiscoveryscope.html). For the first line in each scope file, add a comment with a unique scope name to use. Here is an example scope file named vcenter\_NA.scope.
+Create the scope files for the proper hypervisors under the scopes directory. For details about the format of a scope file, see the [TADDM user's guide](https://www.ibm.com/support/knowledgecenter/SSPLFC_7.3.0/com.ibm.taddm.doc_7.3/UserGuide/t_cmdb_loaddiscoveryscope.html). For the first line in each scope file, add a comment with a unique scope name to use. Here is an example scope file named vcenter\_NA.scope.
 
     
     # vCenter NA
@@ -61,10 +61,10 @@ When the files are loaded, the scope name in the comments on the first line will
 
 The general flow of the script is as follows.
 
-1.  System P HMC scopes are loaded into TADDM from scopes/systemp\_hmc\_<geo>.scope files.
+1.  System P HMC scopes are loaded into TADDM from scopes/systemp\_hmc\_\<geo\>.scope files.
 2.  Discovery is run against all HMC targets using the discovery profile specified in the script. The script goes into a sleep cycle waiting for the discovery to complete.
 3.  The buildscopes.jy script is executed to build SystemP LPAR scopes by geography. Those scopes are then automatically loaded into TADDM. Discovery is **not** started against those targets.
-4.  VMware vCenter scopes are loaded into TADDM from scopes/vcenter\_<geo>.scope files.
+4.  VMware vCenter scopes are loaded into TADDM from scopes/vcenter\_\<geo\>.scope files.
 5.  Discovery is run against all vCenter targets using the discovery profile specified in the script. The script goes into a sleep cycle waiting for the discovery to complete.
 6.  The buildscopes.jy script is executed to build Windows VM scopes by geography. Those scopes are then automatically loaded into TADDM. Discovery is **not** started against those targets.
 7.  The buildscopes.jy script is executed to build Linux VM scopes by geography. Those scopes are then automatically loaded into TADDM. Discovery is **not** started against those targets.
