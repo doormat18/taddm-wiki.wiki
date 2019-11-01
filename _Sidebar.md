@@ -17,3 +17,4 @@
     * [Migrating Definitions](https://github.com/doormat18/taddm-wiki/wiki/Migrating-Business-Application-Definitions)
     * [Grouping Patterns](https://github.com/doormat18/taddm-wiki/wiki/Grouping-Patterns)
     * [Creating Empty BizApps](https://github.com/doormat18/taddm-wiki/wiki/Creating-Empty-Business-Applications)
+  * [Scope Management](https://github.com/doormat18/taddm-wiki/wiki/Scope-Management)
