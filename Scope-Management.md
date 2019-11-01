@@ -1,0 +1,1 @@
+This section covers best practices for managing IP-based discovery scopes for TADDM.
