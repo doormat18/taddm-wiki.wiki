@@ -10,5 +10,6 @@ The following best practices are available for TADDM:
   * [Asynchronous Discovery](https://github.com/doormat18/taddm-wiki/wiki/Asynchronous-Discovery-(ASD))
   * [Changing Access List Entries Programmatically](https://github.com/doormat18/taddm-wiki/wiki/Changing-Access-List-Entries-Programmatically)
   * [Automating Bulkload _(Script-based)_](https://github.com/doormat18/taddm-wiki/wiki/Automating-Bulkload)
+  * [Automate downloading and import of DLAs _(Python-based)_](https://github.com/doormat18/taddm-wiki/wiki/Automate-downloading-and-import-of-DLAs)
   * [Business Application Mapping](https://github.com/doormat18/taddm-wiki/wiki/Business-Application-Mapping)
   * [Scope Management](https://github.com/doormat18/taddm-wiki/wiki/Scope-Management)
