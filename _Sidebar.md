@@ -22,4 +22,5 @@
     * [Building from Discovered](https://github.com/doormat18/taddm-wiki/wiki/Building-Scope-Sets-from-Discovered-Systems)
     * [Building from Hypervisor](https://github.com/doormat18/taddm-wiki/wiki/Automatically-Building-Scopes-from-Hypervisor-Discovery)
     * [Building from BizApps](https://github.com/doormat18/taddm-wiki/wiki/Building-Scope-Sets-from-Existing-Business-Applications)
+    * [Loading Performance](https://github.com/doormat18/taddm-wiki/wiki/Scope-Loading-Performance)
 * [Sensors](https://github.com/doormat18/taddm-wiki/wiki/Sensors)
