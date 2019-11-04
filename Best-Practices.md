@@ -8,5 +8,6 @@ The following best practices are available for TADDM:
   * [Purge Change History](https://github.com/doormat18/taddm-wiki/wiki/Purge-Change-History)
   * [Self Monitoring](https://github.com/doormat18/taddm-wiki/wiki/TADDM-Self-Monitoring)
   * [Asynchronous Discovery](https://github.com/doormat18/taddm-wiki/wiki/Asynchronous-Discovery-(ASD))
+  * [Changing Access List Entries Programmatically](https://github.com/doormat18/taddm-wiki/wiki/Changing-Access-List-Entries-Programmatically)
   * [Business Application Mapping](https://github.com/doormat18/taddm-wiki/wiki/Business-Application-Mapping)
   * [Scope Management](https://github.com/doormat18/taddm-wiki/wiki/Scope-Management)
