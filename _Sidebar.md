@@ -44,6 +44,7 @@
 
 * [TMS DLA Best Practices](TMS-DLA-Best-Practices)
 * [Configuring for Active Directory](Configuring-for-Active-Directory-(including-over-SSL))
+* [ServiceNow](ServiceNow-Integration)
 
 </p>
 </details>
