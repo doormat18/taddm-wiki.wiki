@@ -49,4 +49,10 @@
 </p>
 </details>
 
-<details><summary><a href="Sensors">Sensors</a></summary></details>
+<details><summary><a href="Sensors">Sensors</a></summary>
+<p>
+
+* [Supported Target Systems](Sensors-and-Supported-Target-Systems)
+
+</p>
+</details>
