@@ -1,7 +1,16 @@
-* [Home](https://github.com/doormat18/taddm-wiki/wiki/Home)
-* [Overview and Planning](https://github.com/doormat18/taddm-wiki/wiki/Overview-and-Planning)
-  * [Level 1 vs Level 2 Discovery](https://github.com/doormat18/taddm-wiki/wiki/Level-1-Versus-Level-2-Discovery)
-* [Best Practices](https://github.com/doormat18/taddm-wiki/wiki/Best-Practices)
+<details><summary><a href="https://github.com/doormat18/taddm-wiki/wiki/Home">Home</a></summary></details>
+
+<details><summary><a href="https://github.com/doormat18/taddm-wiki/wiki/Overview-and-Planning">Overview and Planning</a></summary>
+<p>
+
+* [Level 1 vs Level 2 Discovery](https://github.com/doormat18/taddm-wiki/wiki/Level-1-Versus-Level-2-Discovery)
+
+</p>
+</details>
+
+<details><summary><a href="https://github.com/doormat18/taddm-wiki/wiki/Best-Practices">Best Practices</a></summary>
+<p>
+
   * [Cygwin OpenSSH on Gateway Server](https://github.com/doormat18/taddm-wiki/wiki/Setting-up-a-Cygwin-OpenSSH-Server-for-Windows-Domains-on-a-TADDM-Gateway-Server)
   * [Setting AdminInfo](https://github.com/doormat18/taddm-wiki/wiki/Setting-AdminInfo-on-a-ComputerSystem)
   * [Expiring Data](https://github.com/doormat18/taddm-wiki/wiki/Expiring-TADDM-Data)
@@ -26,4 +35,8 @@
     * [Building from Hypervisor](https://github.com/doormat18/taddm-wiki/wiki/Automatically-Building-Scopes-from-Hypervisor-Discovery)
     * [Building from BizApps](https://github.com/doormat18/taddm-wiki/wiki/Building-Scope-Sets-from-Existing-Business-Applications)
     * [Loading Performance](https://github.com/doormat18/taddm-wiki/wiki/Scope-Loading-Performance)
-* [Sensors](https://github.com/doormat18/taddm-wiki/wiki/Sensors)
+
+</p>
+</details>
+
+<details><summary><a href="https://github.com/doormat18/taddm-wiki/wiki/Sensors">Sensors</a></summary></details>
