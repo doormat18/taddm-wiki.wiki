@@ -1,4 +1,4 @@
-<details><summary><a href="../Home">Home</a></summary></details>
+<details><summary><a href="Home">Home</a></summary></details>
 
 <details><summary><a href="../Overview-and-Planning">Overview and Planning</a></summary>
 <p>
