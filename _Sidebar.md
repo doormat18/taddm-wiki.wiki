@@ -42,6 +42,8 @@
 <details><summary><a href="Integration-Scenarios">Integration Scenarios</a></summary>
 <p>
 
+* [TMS DLA Best Practices](TMS-DLA-Best-Practices)
+
 </p>
 </details>
 
